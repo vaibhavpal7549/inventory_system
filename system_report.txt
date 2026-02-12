@@ -1,0 +1,9 @@
+
+System Information Report
+--------------------------
+Platform: win32
+CPU Cores: 12
+Total Memory: 16473231360
+Free Memory: 5171535872
+Current Working Directory: D:\inventory_system
+Absolute File Path: D:\inventory_system\system_info.js
