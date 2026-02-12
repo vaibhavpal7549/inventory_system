@@ -1,0 +1,6 @@
+INFO Server started
+ERROR Database connection failed
+INFO Request received
+ERROR Payment failed
+INFO Success response
+ERROR Timeout occurred

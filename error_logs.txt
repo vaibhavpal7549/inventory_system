@@ -1,0 +1,3 @@
+ERROR Database connection failed
+ERROR Payment failed
+ERROR Timeout occurred
